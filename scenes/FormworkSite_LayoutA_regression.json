@@ -1,0 +1,180 @@
+{
+  "layout": "A",
+  "isaacSimVersion": "6.2.0.0",
+  "proxyDisclaimer": "Simulation-only proxy results; do not validate real hardware or worker safety.",
+  "geometryAudit": {
+    "workerFootMidpointErrMm": 0.0,
+    "openSidePostBaseOverlap": false
+  },
+  "interlocks": {
+    "attachAtHomeRefused": true,
+    "attachAtPickupDiag": {
+      "cups_in_bounds": true,
+      "cup_gaps_mm": [
+        0.0,
+        -0.0,
+        0.0,
+        -0.0
+      ],
+      "mean_abs_gap_mm": 0.0,
+      "normal_err_deg": 0.001,
+      "physx_contact": true,
+      "ok": true
+    },
+    "earlyAirborneReleaseRefused": true,
+    "unlatchedSeatReleaseRefused": true,
+    "latchedReleaseSucceeded": true
+  },
+  "stages": {
+    "I1_Pickup": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 2.267,
+      "max_joint_err_deg": 0.0016,
+      "max_joint_vel_deg_s": 0.2501,
+      "gripper_pos_err_mm": 0.03,
+      "gripper_rot_err_deg": 0.002
+    },
+    "I2_LiftClear": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 1.633,
+      "max_joint_err_deg": 0.05,
+      "max_joint_vel_deg_s": 1.3633,
+      "gripper_pos_err_mm": 0.95,
+      "gripper_rot_err_deg": 0.083
+    },
+    "I2_ClearOut": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 1.2,
+      "max_joint_err_deg": 0.0544,
+      "max_joint_vel_deg_s": 1.4042,
+      "gripper_pos_err_mm": 1.22,
+      "gripper_rot_err_deg": 0.098
+    },
+    "I2_SpinHoriz": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 2.833,
+      "max_joint_err_deg": 0.0513,
+      "max_joint_vel_deg_s": 1.3421,
+      "gripper_pos_err_mm": 1.17,
+      "gripper_rot_err_deg": 0.095
+    },
+    "I2_HalfRotate": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 1.733,
+      "max_joint_err_deg": 0.088,
+      "max_joint_vel_deg_s": 1.7574,
+      "gripper_pos_err_mm": 1.88,
+      "gripper_rot_err_deg": 0.143
+    },
+    "I2_Rotate": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 4.967,
+      "max_joint_err_deg": 0.0835,
+      "max_joint_vel_deg_s": 1.9296,
+      "gripper_pos_err_mm": 1.74,
+      "gripper_rot_err_deg": 0.133
+    },
+    "I2_Transport1": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 4.133,
+      "max_joint_err_deg": 0.0111,
+      "max_joint_vel_deg_s": 0.4649,
+      "gripper_pos_err_mm": 0.18,
+      "gripper_rot_err_deg": 0.018
+    },
+    "I2_Transport2": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 3.3,
+      "max_joint_err_deg": 0.0507,
+      "max_joint_vel_deg_s": 0.0,
+      "gripper_pos_err_mm": 0.79,
+      "gripper_rot_err_deg": 0.086
+    },
+    "I3_PrePlaceApproach": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 2.333,
+      "max_joint_err_deg": 0.0276,
+      "max_joint_vel_deg_s": 0.0,
+      "gripper_pos_err_mm": 0.52,
+      "gripper_rot_err_deg": 0.054
+    },
+    "I3_PrePlaceAligned": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 1.167,
+      "max_joint_err_deg": 0.0611,
+      "max_joint_vel_deg_s": 1.9827,
+      "gripper_pos_err_mm": 1.12,
+      "gripper_rot_err_deg": 0.106
+    },
+    "I3_Seat": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 1.5,
+      "max_joint_err_deg": 0.031,
+      "max_joint_vel_deg_s": 0.0,
+      "gripper_pos_err_mm": 0.82,
+      "gripper_rot_err_deg": 0.07
+    },
+    "I7_BackOff": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 0.967,
+      "max_joint_err_deg": 0.0077,
+      "max_joint_vel_deg_s": 0.3237,
+      "gripper_pos_err_mm": 0.15,
+      "gripper_rot_err_deg": 0.016
+    },
+    "Home": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 3.967,
+      "max_joint_err_deg": 0.0145,
+      "max_joint_vel_deg_s": 0.6276,
+      "gripper_pos_err_mm": 0.29,
+      "gripper_rot_err_deg": 0.027
+    }
+  },
+  "renderOutputs": {
+    "camera": "Overview",
+    "cameraPath": "/World/Cameras/Overview",
+    "videoPath": "scenes/replays/LayoutA_Overview.mp4",
+    "frameCount": 405,
+    "fps": 15.0,
+    "keyframes": [
+      "scenes/replays/LayoutA_Overview_keyframes/00_home_start.png",
+      "scenes/replays/LayoutA_Overview_keyframes/01_i1_pickup.png",
+      "scenes/replays/LayoutA_Overview_keyframes/02_i2_lift_clear.png",
+      "scenes/replays/LayoutA_Overview_keyframes/03_i2_rotate.png",
+      "scenes/replays/LayoutA_Overview_keyframes/04_i2_transport.png",
+      "scenes/replays/LayoutA_Overview_keyframes/05_i3_preplace.png",
+      "scenes/replays/LayoutA_Overview_keyframes/06_i3_seat.png",
+      "scenes/replays/LayoutA_Overview_keyframes/07_restraint_latched.png",
+      "scenes/replays/LayoutA_Overview_keyframes/08_i7_backoff.png",
+      "scenes/replays/LayoutA_Overview_keyframes/09_final_settled.png"
+    ]
+  },
+  "summary": {
+    "maxMeasuredJointErrDeg": 0.088,
+    "maxMeasuredGripperPosErrMm": 1.88,
+    "finalPanelPosM": [
+      -0.001,
+      0.0598,
+      0.62
+    ],
+    "targetPanelPosM": [
+      0.0,
+      0.06,
+      0.62
+    ],
+    "finalPanelPosErrMm": 1.06,
+    "finalPanelRotErrDeg": 0.069,
+    "postSoakPanelSpeedMS": 0.0,
+    "groundContactCount": 0,
+    "rebarContactCount": 0,
+    "loadSupportedAfterRetract": true,
+    "restraintEngagedAfterRetract": true,
+    "peakProxyVacuumDemand": {
+      "pull_n": 158.651,
+      "shear_n": 176.077,
+      "moment_nm": 4.401,
+      "ratio": 0.665
+    }
+  }
+}

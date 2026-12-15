@@ -1,0 +1,449 @@
+{
+  "layoutId": "B",
+  "layoutLabel": "Layout B (Unit B +X elevated stand 0.80 m, worker -X/+Y oblique approach)",
+  "scene": "scenes/FormworkSite_LayoutB.usd",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "force": "N",
+    "torque": "N*m",
+    "upAxis": "Z"
+  },
+  "coordinateFrame": {
+    "origin": "Ground midpoint of rebar cage front face beside final panel",
+    "plusX": "Along rebar cage face toward marked end (/World/Site/RebarCage/MarkedEnd_PlusX)",
+    "plusY": "Outward into worker approach aisle",
+    "plusZ": "Vertical up"
+  },
+  "site": {
+    "provenance": "PROXY",
+    "lighting": {
+      "baseline": "sunny_construction_site",
+      "sunAzimuthDeg": 120.0,
+      "sunElevationDeg": 48.0
+    },
+    "rebarCage": {
+      "prim": "/World/Site/RebarCage",
+      "frontFaceY": 0.0,
+      "xSpan": [
+        -1.2,
+        1.2
+      ],
+      "ySpan": [
+        -0.36,
+        0.0
+      ],
+      "zSpan": [
+        0.0,
+        2.2
+      ]
+    },
+    "pickupTable": {
+      "prim": "/World/Site/PickupTable",
+      "centerXY": [
+        1.35,
+        0.9
+      ],
+      "topZ": 0.58,
+      "sizeXYZ": [
+        0.76,
+        1.32,
+        0.58
+      ]
+    },
+    "restraintFixture": {
+      "prim": "/World/Site/RestraintFixture",
+      "provenance": "PROXY",
+      "seatingZ": 0.02,
+      "panelToCageGapM": 0.035,
+      "adjacentFormworkSide": "right"
+    }
+  },
+  "robots": {
+    "activeUnit": "B",
+    "stagesDeg": {
+      "Home": [
+        19.1,
+        6.3,
+        110.19,
+        -26.49,
+        90.0,
+        109.1
+      ],
+      "I1_Pickup": [
+        19.1,
+        39.807,
+        125.048,
+        -74.855,
+        90.0,
+        109.1
+      ],
+      "I2_LiftClear": [
+        19.1,
+        9.77,
+        114.8,
+        -34.57,
+        90.0,
+        109.1
+      ],
+      "I2_ClearOut": [
+        14.82,
+        26.07,
+        91.53,
+        -27.6,
+        90.0,
+        104.82
+      ],
+      "I2_SpinHoriz": [
+        14.82,
+        26.07,
+        91.53,
+        -27.6,
+        90.0,
+        194.82
+      ],
+      "I2_HalfRotate": [
+        22.26,
+        5.1,
+        111.56,
+        -69.45,
+        74.46,
+        196.14
+      ],
+      "I2_Rotate": [
+        25.92,
+        2.1,
+        104.19,
+        73.71,
+        -64.08,
+        180.0
+      ],
+      "I2_Transport1": [
+        130.48,
+        -28.06,
+        133.87,
+        74.19,
+        -49.52,
+        180.0
+      ],
+      "I2_Transport2": [
+        184.59,
+        13.05,
+        139.71,
+        27.24,
+        -100.41,
+        180.0
+      ],
+      "I3_PrePlaceApproach": [
+        216.856,
+        52.22,
+        108.78,
+        19.0,
+        -143.144,
+        180.0
+      ],
+      "I3_PrePlaceAligned": [
+        228.24,
+        55.74,
+        96.67,
+        27.6,
+        -131.76,
+        180.0
+      ],
+      "I3_Seat": [
+        228.24,
+        63.95,
+        93.88,
+        22.17,
+        -131.76,
+        180.0
+      ],
+      "I7_BackOff": [
+        216.856,
+        61.3,
+        105.88,
+        12.82,
+        -143.144,
+        180.0
+      ]
+    },
+    "stageSequences": {
+      "Home (Above Pickup)": [
+        "Home"
+      ],
+      "I1 Pickup Touch": [
+        "I1_Pickup"
+      ],
+      "I2 Lift & Rotate": [
+        "I2_LiftClear",
+        "I2_ClearOut",
+        "I2_SpinHoriz",
+        "I2_HalfRotate",
+        "I2_Rotate",
+        "I2_Transport1",
+        "I2_Transport2"
+      ],
+      "I3 Place Vertical": [
+        "I3_PrePlaceApproach",
+        "I3_PrePlaceAligned",
+        "I3_Seat"
+      ],
+      "I7 Retract Home": [
+        "I7_BackOff",
+        "I2_Transport1",
+        "Home"
+      ]
+    },
+    "presetsDeg": {
+      "Home (Above Pickup)": [
+        19.1,
+        6.3,
+        110.19,
+        -26.49,
+        90.0,
+        109.1
+      ],
+      "I1 Pickup Touch": [
+        19.1,
+        39.807,
+        125.048,
+        -74.855,
+        90.0,
+        109.1
+      ],
+      "I2 Lift & Rotate": [
+        184.59,
+        13.05,
+        139.71,
+        27.24,
+        -100.41,
+        180.0
+      ],
+      "I3 Place Vertical": [
+        228.24,
+        63.95,
+        93.88,
+        22.17,
+        -131.76,
+        180.0
+      ]
+    },
+    "unitA": {
+      "prim": "/World/ReferenceFrames/RobotBase_A",
+      "model": "Techman TM20S",
+      "provenance": "PROXY",
+      "basePos": [
+        -0.62,
+        0.85,
+        0.55
+      ],
+      "baseYawDeg": 180.0,
+      "instantiated": false
+    },
+    "unitB": {
+      "prim": "/World/TM20S",
+      "model": "Techman TM20S",
+      "provenance": "manufacturer_nominal_xacro_with_proxy_gains",
+      "basePos": [
+        0.65,
+        0.85,
+        0.8
+      ],
+      "baseYawDeg": 0.0,
+      "instantiated": true
+    },
+    "activeInitialState": {
+      "poseDeg": [
+        19.1,
+        6.3,
+        110.19,
+        -26.49,
+        90.0,
+        109.1
+      ],
+      "flangeWorldPos": [
+        1.35,
+        0.9,
+        1.225
+      ],
+      "gripperTipWorldPos": [
+        1.35,
+        0.9,
+        1.05
+      ]
+    }
+  },
+  "vacuumGripper": {
+    "prim": "/World/TM20S/vacuum_gripper",
+    "provenance": "PROXY",
+    "massKg": 3.5,
+    "cupCount": 4,
+    "cupLocalXY": [
+      [
+        -0.18,
+        -0.24
+      ],
+      [
+        0.18,
+        -0.24
+      ],
+      [
+        -0.18,
+        0.24
+      ],
+      [
+        0.18,
+        0.24
+      ]
+    ],
+    "tipOffsetZ": 0.175,
+    "nominalPullOffN": 600.0,
+    "nominalShearN": 300.0,
+    "nominalMomentNm": 90.0,
+    "nominalPressureKPa": -65.0
+  },
+  "sensors": {
+    "armLiDAR": {
+      "prim": "/World/TM20S/link_3/ArmLiDAR",
+      "parentLink": "/World/TM20S/link_3",
+      "provenance": "PROXY",
+      "localPos": [
+        0.26,
+        -0.088,
+        -0.058
+      ],
+      "localRpyDeg": [
+        -90.0,
+        0.0,
+        0.0
+      ],
+      "initialWorldPos": [
+        0.9919,
+        0.907,
+        1.5602
+      ],
+      "rangeM": 20.0,
+      "scanRateHz": 10.0
+    },
+    "wristDepthCamera": {
+      "prim": "/World/TM20S/link_6/WristDepthCamera/Camera",
+      "parentLink": "/World/TM20S/link_6",
+      "provenance": "PROXY",
+      "localPos": [
+        0.0,
+        -0.072,
+        0.025
+      ],
+      "localRpyDeg": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "initialWorldPos": [
+        1.35,
+        0.972,
+        1.2
+      ],
+      "focalLengthMm": 19.3,
+      "horizontalApertureMm": 36.0,
+      "frameRateHz": 30.0
+    }
+  },
+  "panel": {
+    "prim": "/World/Workpiece/FormworkPanel",
+    "provenance": "PROXY",
+    "dimensionsM": {
+      "width": 0.6,
+      "thickness": 0.05,
+      "height": 1.2
+    },
+    "massKg": 12.0,
+    "weightN": 117.72,
+    "cogLocalM": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "diagonalInertiaKgM2": [
+      1.4425,
+      1.8,
+      0.3625
+    ],
+    "initialPose": {
+      "pos": [
+        1.35,
+        0.9,
+        0.607
+      ],
+      "rpyDeg": [
+        90.0,
+        0.0,
+        0.0
+      ]
+    },
+    "finalPose": {
+      "pos": [
+        0.0,
+        0.06,
+        0.62
+      ],
+      "rpyDeg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "fixingPointsWorldAtFinalPose": {
+      "Fix_BL": [
+        -0.24,
+        0.085,
+        0.2
+      ],
+      "Fix_BR": [
+        0.24,
+        0.085,
+        0.2
+      ],
+      "Fix_TL": [
+        -0.24,
+        0.085,
+        1.04
+      ],
+      "Fix_TR": [
+        0.24,
+        0.085,
+        1.04
+      ]
+    }
+  },
+  "worker": {
+    "prim": "/World/Worker",
+    "provenance": "PROXY",
+    "statureM": 1.8,
+    "posture": "ready_approach",
+    "initialFootMidpointXY": [
+      -0.75,
+      2.05
+    ],
+    "initialYawDeg": -62.0,
+    "segments": [
+      "Pelvis",
+      "Torso",
+      "Head",
+      "LeftThigh",
+      "LeftShin",
+      "LeftFoot",
+      "RightThigh",
+      "RightShin",
+      "RightFoot",
+      "LeftUpperArm",
+      "LeftForearm",
+      "LeftHand",
+      "RightUpperArm",
+      "RightForearm",
+      "RightHand",
+      "FixingTool"
+    ]
+  }
+}

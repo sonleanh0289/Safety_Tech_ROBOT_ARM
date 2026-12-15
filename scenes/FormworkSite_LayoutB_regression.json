@@ -1,0 +1,161 @@
+{
+  "layout": "B",
+  "isaacSimVersion": "6.2.0.0",
+  "proxyDisclaimer": "Simulation-only proxy results; do not validate real hardware or worker safety.",
+  "geometryAudit": {
+    "workerFootMidpointErrMm": 0.0,
+    "openSidePostBaseOverlap": false
+  },
+  "interlocks": {
+    "attachAtHomeRefused": true,
+    "attachAtPickupDiag": {
+      "cups_in_bounds": true,
+      "cup_gaps_mm": [
+        0.0,
+        0.01,
+        -0.01,
+        0.0
+      ],
+      "mean_abs_gap_mm": 0.01,
+      "normal_err_deg": 0.002,
+      "physx_contact": true,
+      "ok": true
+    },
+    "earlyAirborneReleaseRefused": true,
+    "unlatchedSeatReleaseRefused": true,
+    "latchedReleaseSucceeded": true
+  },
+  "stages": {
+    "I1_Pickup": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 2.267,
+      "max_joint_err_deg": 0.0025,
+      "max_joint_vel_deg_s": 0.4444,
+      "gripper_pos_err_mm": 0.04,
+      "gripper_rot_err_deg": 0.002
+    },
+    "I2_LiftClear": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 1.6,
+      "max_joint_err_deg": 0.0511,
+      "max_joint_vel_deg_s": 1.1724,
+      "gripper_pos_err_mm": 0.98,
+      "gripper_rot_err_deg": 0.082
+    },
+    "I2_ClearOut": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 1.2,
+      "max_joint_err_deg": 0.0548,
+      "max_joint_vel_deg_s": 1.2014,
+      "gripper_pos_err_mm": 1.21,
+      "gripper_rot_err_deg": 0.095
+    },
+    "I2_SpinHoriz": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 2.833,
+      "max_joint_err_deg": 0.0511,
+      "max_joint_vel_deg_s": 1.1267,
+      "gripper_pos_err_mm": 1.15,
+      "gripper_rot_err_deg": 0.091
+    },
+    "I2_HalfRotate": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 1.7,
+      "max_joint_err_deg": 0.079,
+      "max_joint_vel_deg_s": 1.7195,
+      "gripper_pos_err_mm": 1.74,
+      "gripper_rot_err_deg": 0.138
+    },
+    "I2_Rotate": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 4.833,
+      "max_joint_err_deg": 0.0823,
+      "max_joint_vel_deg_s": 0.0,
+      "gripper_pos_err_mm": 1.63,
+      "gripper_rot_err_deg": 0.129
+    },
+    "I2_Transport1": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 2.933,
+      "max_joint_err_deg": 0.0126,
+      "max_joint_vel_deg_s": 0.5344,
+      "gripper_pos_err_mm": 0.21,
+      "gripper_rot_err_deg": 0.019
+    },
+    "I2_Transport2": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 3.067,
+      "max_joint_err_deg": 0.0759,
+      "max_joint_vel_deg_s": 0.0,
+      "gripper_pos_err_mm": 1.43,
+      "gripper_rot_err_deg": 0.122
+    },
+    "I3_PrePlaceApproach": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 2.367,
+      "max_joint_err_deg": 0.0588,
+      "max_joint_vel_deg_s": 0.0,
+      "gripper_pos_err_mm": 1.17,
+      "gripper_rot_err_deg": 0.107
+    },
+    "I3_PrePlaceAligned": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 1.5,
+      "max_joint_err_deg": 0.0683,
+      "max_joint_vel_deg_s": 0.0,
+      "gripper_pos_err_mm": 1.52,
+      "gripper_rot_err_deg": 0.121
+    },
+    "I3_Seat": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 1.5,
+      "max_joint_err_deg": 0.0742,
+      "max_joint_vel_deg_s": 0.0,
+      "gripper_pos_err_mm": 0.88,
+      "gripper_rot_err_deg": 0.051
+    },
+    "I7_BackOff": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 0.867,
+      "max_joint_err_deg": 0.009,
+      "max_joint_vel_deg_s": 0.3985,
+      "gripper_pos_err_mm": 0.24,
+      "gripper_rot_err_deg": 0.02
+    },
+    "Home": {
+      "status": "SETTLED",
+      "elapsed_sim_s": 4.067,
+      "max_joint_err_deg": 0.0149,
+      "max_joint_vel_deg_s": 0.6491,
+      "gripper_pos_err_mm": 0.3,
+      "gripper_rot_err_deg": 0.026
+    }
+  },
+  "summary": {
+    "maxMeasuredJointErrDeg": 0.0823,
+    "maxMeasuredGripperPosErrMm": 1.74,
+    "finalPanelPosM": [
+      0.0009,
+      0.0606,
+      0.62
+    ],
+    "targetPanelPosM": [
+      0.0,
+      0.06,
+      0.62
+    ],
+    "finalPanelPosErrMm": 1.04,
+    "finalPanelRotErrDeg": 0.056,
+    "postSoakPanelSpeedMS": 0.0,
+    "groundContactCount": 0,
+    "rebarContactCount": 0,
+    "loadSupportedAfterRetract": true,
+    "restraintEngagedAfterRetract": true,
+    "peakProxyVacuumDemand": {
+      "pull_n": 163.513,
+      "shear_n": 180.545,
+      "moment_nm": 4.503,
+      "ratio": 0.752
+    }
+  }
+}
